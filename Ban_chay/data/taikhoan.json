@@ -1,0 +1,128 @@
+[
+  {
+    "ten_dn": "admin",
+    "mat_khau_hash": "f2fec2d2402b51f1642c58f7c924c087$71f5f80cd443f27b12f539233883dc92e5f12b2c0a62db5b9abb2f53c69e6572",
+    "vai_tro": "quantri",
+    "ma_sv": ""
+  },
+  {
+    "ten_dn": "SV001",
+    "mat_khau_hash": "88a221462143836149feb86701047038$52034c6ba9a6e4d2d93308209ae9d007be7a7c3eff2752c8ed188853cd60c180",
+    "vai_tro": "sinhvien",
+    "ma_sv": "SV001"
+  },
+  {
+    "ten_dn": "SV002",
+    "mat_khau_hash": "70d5dca1ff5dc2dd6fa373638ddf3098$95b594cbd74ef83dfff0d23d304bab67f0d890d92031f27c17ca56b6d18f5fb9",
+    "vai_tro": "sinhvien",
+    "ma_sv": "SV002"
+  },
+  {
+    "ten_dn": "SV003",
+    "mat_khau_hash": "18912d168462442d4856216ded1c3540$935000b4efe48b1e91f15dcb13634f1aef111f4f8698452d0db28e9b6f695a44",
+    "vai_tro": "sinhvien",
+    "ma_sv": "SV003"
+  },
+  {
+    "ten_dn": "SV004",
+    "mat_khau_hash": "57f6370cde0ce15b7d58defab8dfc82c$268b5d80e30750f22ccb5af03faf70d0d587e8bfc1e1f6e6e20d2723a36f0dec",
+    "vai_tro": "sinhvien",
+    "ma_sv": "SV004"
+  },
+  {
+    "ten_dn": "SV005",
+    "mat_khau_hash": "01646fbe4c7596702fd14821c753b28a$38e8229419c61131edd5a3c0f9be37630428dd40cf017f1969b79caddfa5d260",
+    "vai_tro": "sinhvien",
+    "ma_sv": "SV005"
+  },
+  {
+    "ten_dn": "SV006",
+    "mat_khau_hash": "f7157bfcba0714d01dc7f93d4ae61db0$01944e58b394be65ba7dc684cb6c40542ef6dca71ecde5edb1cdaff124eef6a0",
+    "vai_tro": "sinhvien",
+    "ma_sv": "SV006"
+  },
+  {
+    "ten_dn": "SV007",
+    "mat_khau_hash": "3247386f45f2035c19c1ba7ab3d586f2$4ef6270c100b902aafd0cbbf10e72ab253528cf99f5150ff8b82fe4b9f90c13a",
+    "vai_tro": "sinhvien",
+    "ma_sv": "SV007"
+  },
+  {
+    "ten_dn": "SV008",
+    "mat_khau_hash": "b98c23e55b7bcfca434acb768f11592e$d2bf14179109e5744dd3afd01c76724d334084df33281a21e5aad8285a42c340",
+    "vai_tro": "sinhvien",
+    "ma_sv": "SV008"
+  },
+  {
+    "ten_dn": "SV009",
+    "mat_khau_hash": "0f2d9de73d60cadc301f276835872083$0e377fce540b18f48ae5fde712ecc58465ae7edd4a1fc14b8bea19fffa0764c9",
+    "vai_tro": "sinhvien",
+    "ma_sv": "SV009"
+  },
+  {
+    "ten_dn": "SV010",
+    "mat_khau_hash": "b2a2335e78b10604e61a468bf7db48bd$58bf86a4a7d72b80c9c7c9c558217452aae73ec5ab4e68a805bf61b2a0715ad3",
+    "vai_tro": "sinhvien",
+    "ma_sv": "SV010"
+  },
+  {
+    "ten_dn": "SV011",
+    "mat_khau_hash": "1e5597bcb43ce80b26c147a71c6dcf35$e551e7bb1fc3991e53f70f3f605b3aeabdaad99a5cc61e87f017f07f3983ff70",
+    "vai_tro": "sinhvien",
+    "ma_sv": "SV011"
+  },
+  {
+    "ten_dn": "SV012",
+    "mat_khau_hash": "e8c214a66ba1e016cafa9d44810b9bda$91aa9d91322644acd497619a49ebf1394ad0031106c1f0a9cf2a3c371696b6c5",
+    "vai_tro": "sinhvien",
+    "ma_sv": "SV012"
+  },
+  {
+    "ten_dn": "SV013",
+    "mat_khau_hash": "30f701d9759dc9527aa6445322152cb1$926d05a92f67b57d9633775d3a6c3ac51ed4300624f3207c722e719e886aa7f9",
+    "vai_tro": "sinhvien",
+    "ma_sv": "SV013"
+  },
+  {
+    "ten_dn": "SV014",
+    "mat_khau_hash": "4845200259cbaed426209cd0ad2f95b5$67a6e4dadcc18d351ace4d00c75311c1c4292be7afd26303befe9b4e1d3cbd9e",
+    "vai_tro": "sinhvien",
+    "ma_sv": "SV014"
+  },
+  {
+    "ten_dn": "SV015",
+    "mat_khau_hash": "0e3931a16608118eb3d0b2783616be1a$0a953806e3fa883d6273f0d503569469c80f737491f010705b59aed2dff61a33",
+    "vai_tro": "sinhvien",
+    "ma_sv": "SV015"
+  },
+  {
+    "ten_dn": "SV016",
+    "mat_khau_hash": "16e69cddbb6df0928a1bf79c4bdd7a4e$31d1e3e934aee776df65637926555ec26f32552e3986f90a9cea62904d09acd5",
+    "vai_tro": "sinhvien",
+    "ma_sv": "SV016"
+  },
+  {
+    "ten_dn": "SV017",
+    "mat_khau_hash": "ae4fc46868fc6dfaa70fdfed3a43fcc0$aa60e395f40dc1650be3411fc9159763a4786887ff6e7a540e88bf9c317b56d5",
+    "vai_tro": "sinhvien",
+    "ma_sv": "SV017"
+  },
+  {
+    "ten_dn": "SV018",
+    "mat_khau_hash": "05a21864ae453064c119444a6646d9c0$e2cb68bf67e5a63e0c7d3217b379408dd02e39db7f6494e625a2d87219816df9",
+    "vai_tro": "sinhvien",
+    "ma_sv": "SV018"
+  },
+  {
+    "ten_dn": "SV019",
+    "mat_khau_hash": "ade9a30927fea42cbb082bf8ffeddbc2$6ddacd706aa5697250c9b29f1cb7cac8c882ae901b67b21c4224def6846cc33d",
+    "vai_tro": "sinhvien",
+    "ma_sv": "SV019"
+  },
+  {
+    "ten_dn": "SV020",
+    "mat_khau_hash": "3fc21d40609ffdfa92d9f2750294d248$dc609d1f3afca62f0d7d2a94e3f4dbd15dc747524d90e6049f03ebb935e5102f",
+    "vai_tro": "sinhvien",
+    "ma_sv": "SV020"
+  }
+]

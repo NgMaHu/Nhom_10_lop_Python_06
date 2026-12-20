@@ -1,0 +1,39 @@
+test_account (test_new.TestNew.test_account) ... ok
+test_api (test_new.TestNew.test_api) ... ok
+test_api_missing (test_new.TestNew.test_api_missing) ... ok
+test_backup (test_new.TestNew.test_backup) ... ok
+test_cycle (test_new.TestNew.test_cycle) ... ok
+test_empty (test_new.TestNew.test_empty) ... ok
+test_missing (test_new.TestNew.test_missing) ... ok
+test_regex (test_new.TestNew.test_regex) ... ok
+test_role (test_new.TestNew.test_role) ... ok
+test_schedule (test_new.TestNew.test_schedule) ... ok
+test_timeout (test_new.TestNew.test_timeout) ... ok
+test_wrong_old (test_new.TestNew.test_wrong_old) ... ok
+test_cung_mon_khac_lop (test_services.TestDangKy.test_cung_mon_khac_lop) ... ok
+test_da_hoc_mon (test_services.TestDangKy.test_da_hoc_mon) ... ok
+test_dang_ky_hop_le (test_services.TestDangKy.test_dang_ky_hop_le) ... ok
+test_dang_ky_trung_lop (test_services.TestDangKy.test_dang_ky_trung_lop) ... ok
+test_du_tien_quyet (test_services.TestDangKy.test_du_tien_quyet) ... ok
+test_het_cho (test_services.TestDangKy.test_het_cho) ... ok
+test_huy (test_services.TestDangKy.test_huy) ... ok
+test_lien_ke_khong_trung (test_services.TestDangKy.test_lien_ke_khong_trung) ... ok
+test_thieu_tien_quyet (test_services.TestDangKy.test_thieu_tien_quyet) ... ok
+test_trung_lich (test_services.TestDangKy.test_trung_lich) ... ok
+test_file_hong (test_services.TestLuuTru.test_file_hong) ... ok
+test_luu_va_tai (test_services.TestLuuTru.test_luu_va_tai) ... ok
+test_sinh_du_lieu_mau (test_services.TestLuuTru.test_sinh_du_lieu_mau) ... ok
+test_phan_tich_buoi_hoc_loi (test_services.TestQuanLyTimKiemThongKe.test_phan_tich_buoi_hoc_loi) ... ok
+test_sua_lop_si_so (test_services.TestQuanLyTimKiemThongKe.test_sua_lop_si_so) ... ok
+test_them_lop_trung_buoi (test_services.TestQuanLyTimKiemThongKe.test_them_lop_trung_buoi) ... ok
+test_them_mon_loi (test_services.TestQuanLyTimKiemThongKe.test_them_mon_loi) ... ok
+test_them_xoa_mon (test_services.TestQuanLyTimKiemThongKe.test_them_xoa_mon) ... ok
+test_thong_ke (test_services.TestQuanLyTimKiemThongKe.test_thong_ke) ... ok
+test_tim_kiem (test_services.TestQuanLyTimKiemThongKe.test_tim_kiem) ... ok
+test_xac_thuc (test_services.TestQuanLyTimKiemThongKe.test_xac_thuc) ... ok
+test_xoa_lop_xoa_dang_ky (test_services.TestQuanLyTimKiemThongKe.test_xoa_lop_xoa_dang_ky) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 16.518s
+
+OK

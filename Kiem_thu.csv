@@ -1,0 +1,35 @@
+﻿STT,Kiểm thử,Đầu vào,Mong đợi,Thực tế,Trạng thái
+1,account,"Tạo sv025, đổi mật khẩu, tải lại","Đăng nhập được bằng mật khẩu mới, từ chối mật khẩu cũ","Đăng nhập được bằng mật khẩu mới, từ chối mật khẩu cũ",Đạt
+2,api,"Hai mục lễ trùng nhau, tên dư khoảng trắng",Lưu một mục với tên đã chuẩn hóa,Lưu một mục với tên đã chuẩn hóa,Đạt
+3,api_missing,"Mảng rỗng, thiếu trường, 30/02",Từ chối dữ liệu,Từ chối dữ liệu,Đạt
+4,backup,Sửa A thành 4 tín chỉ,"Bản lưu cũ giữ tên ban đầu, dữ liệu mới có 4 tín chỉ","Bản lưu cũ giữ tên ban đầu, dữ liệu mới có 4 tín chỉ",Đạt
+5,cycle,A yêu cầu B trong khi B yêu cầu A,Chặn vòng tiên quyết,Chặn vòng tiên quyết,Đạt
+6,empty,monhoc.json rỗng,Báo lỗi dữ liệu,Báo lỗi dữ liệu,Đạt
+7,missing,Thiếu monhoc.json,"Dừng nạp, giữ nguyên tài khoản","Dừng nạp, giữ nguyên tài khoản",Đạt
+8,regex,SV! và ABC!,Từ chối cả hai mã,Từ chối cả hai mã,Đạt
+9,role,Sinh viên tạo tài khoản,Từ chối cấp quyền,Từ chối cấp quyền,Đạt
+10,schedule,Sửa lịch C_02 trùng A_01 của S1,Từ chối thay lịch,Từ chối thay lịch,Đạt
+11,timeout,Giả lập hết thời gian chờ,Phát hiện lỗi và giữ lịch cũ,Phát hiện lỗi và giữ lịch cũ,Đạt
+12,wrong_old,Sai mật khẩu cũ,Từ chối thay đổi,Từ chối thay đổi,Đạt
+13,cung_mon_khac_lop,Đăng ký hai lớp môn C,Từ chối lớp thứ hai,Từ chối lớp thứ hai,Đạt
+14,da_hoc_mon,S2 chọn lại A đã học,Từ chối đăng ký,Từ chối đăng ký,Đạt
+15,dang_ky_hop_le,S1 chọn A_01,Sĩ số bằng 1,Sĩ số bằng 1,Đạt
+16,dang_ky_trung_lop,S1 chọn C_02 hai lần,Từ chối lần thứ hai,Từ chối lần thứ hai,Đạt
+17,du_tien_quyet,"S2 đã học A, chọn B",Ghi nhận một lớp,Ghi nhận một lớp,Đạt
+18,het_cho,S3 vào A_01 đã đủ 1/1,Báo đủ sĩ số,Báo đủ sĩ số,Đạt
+19,huy,Hủy A_01 hai lần,"Sĩ số về 0, từ chối lần hai","Sĩ số về 0, từ chối lần hai",Đạt
+20,lien_ke_khong_trung,Tiết 1–3 và 4–6,Cho phép cả hai lớp,Cho phép cả hai lớp,Đạt
+21,thieu_tien_quyet,"S1 chưa học A, chọn B",Báo thiếu tiên quyết,Báo thiếu tiên quyết,Đạt
+22,trung_lich,Hai lớp cùng có tiết 3 thứ Hai,Chặn trùng lịch,Chặn trùng lịch,Đạt
+23,file_hong,JSON sai cú pháp,Báo lỗi dữ liệu,Báo lỗi dữ liệu,Đạt
+24,luu_va_tai,"Lưu, mở lại đăng ký S1",Còn 1 đăng ký và phòng P1,Còn 1 đăng ký và phòng P1,Đạt
+25,sinh_du_lieu_mau,Sinh mẫu với seed 1,"10 môn, ít nhất 20 lớp, không vượt sức chứa","10 môn, ít nhất 20 lớp, không vượt sức chứa",Đạt
+26,phan_tich_buoi_hoc_loi,abc hoặc thứ 9,Báo sai định dạng hoặc sai thứ,Báo sai định dạng hoặc sai thứ,Đạt
+27,sua_lop_si_so,Giảm xuống 1 khi đã có 2 người,Chặn cập nhật,Chặn cập nhật,Đạt
+28,them_lop_trung_buoi,Hai buổi giao nhau ở tiết 3,Từ chối lớp,Từ chối lớp,Đạt
+29,them_mon_loi,"Trùng A, tiên quyết ZZ, 0 tín chỉ",Chặn cả ba trường hợp,Chặn cả ba trường hợp,Đạt
+30,them_xoa_mon,"Thêm d, xóa D rồi xóa A","Chuẩn hóa D, xóa D, chặn xóa A","Chuẩn hóa D, xóa D, chặn xóa A",Đạt
+31,thong_ke,S1 đăng ký A_01,"A_01 có 1, B_01 có 0","A_01 có 1, B_01 có 0",Đạt
+32,tim_kiem,"Lọc riêng C, thứ 3, GV1","Tìm được lần lượt 2, 1, 4 lớp","Tìm được lần lượt 2, 1, 4 lớp",Đạt
+33,xac_thuc,Mật khẩu đúng và sai của S1,Cho phép và từ chối tương ứng,Cho phép và từ chối tương ứng,Đạt
+34,xoa_lop_xoa_dang_ky,Xóa A_01 có S1,Gỡ đăng ký liên quan,Gỡ đăng ký liên quan,Đạt

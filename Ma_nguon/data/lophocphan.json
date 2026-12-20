@@ -1,0 +1,432 @@
+[
+  {
+    "ma_lop": "IT101_01",
+    "ma_mon": "IT101",
+    "ma_gv": "GV05",
+    "si_so_toi_da": 2,
+    "buoi_hoc": [
+      {
+        "thu": 6,
+        "tiet_bd": 4,
+        "tiet_kt": 6,
+        "phong": "A302"
+      },
+      {
+        "thu": 4,
+        "tiet_bd": 10,
+        "tiet_kt": 12,
+        "phong": "A101"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT101_02",
+    "ma_mon": "IT101",
+    "ma_gv": "GV03",
+    "si_so_toi_da": 35,
+    "buoi_hoc": [
+      {
+        "thu": 6,
+        "tiet_bd": 7,
+        "tiet_kt": 9,
+        "phong": "B105"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT101_03",
+    "ma_mon": "IT101",
+    "ma_gv": "GV03",
+    "si_so_toi_da": 35,
+    "buoi_hoc": [
+      {
+        "thu": 4,
+        "tiet_bd": 1,
+        "tiet_kt": 3,
+        "phong": "B307"
+      },
+      {
+        "thu": 2,
+        "tiet_bd": 1,
+        "tiet_kt": 3,
+        "phong": "A104"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT102_01",
+    "ma_mon": "IT102",
+    "ma_gv": "GV03",
+    "si_so_toi_da": 30,
+    "buoi_hoc": [
+      {
+        "thu": 7,
+        "tiet_bd": 7,
+        "tiet_kt": 9,
+        "phong": "B401"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT102_02",
+    "ma_mon": "IT102",
+    "ma_gv": "GV04",
+    "si_so_toi_da": 40,
+    "buoi_hoc": [
+      {
+        "thu": 6,
+        "tiet_bd": 10,
+        "tiet_kt": 12,
+        "phong": "B106"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT103_01",
+    "ma_mon": "IT103",
+    "ma_gv": "GV04",
+    "si_so_toi_da": 40,
+    "buoi_hoc": [
+      {
+        "thu": 2,
+        "tiet_bd": 1,
+        "tiet_kt": 3,
+        "phong": "B305"
+      },
+      {
+        "thu": 5,
+        "tiet_bd": 1,
+        "tiet_kt": 3,
+        "phong": "B406"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT103_02",
+    "ma_mon": "IT103",
+    "ma_gv": "GV05",
+    "si_so_toi_da": 30,
+    "buoi_hoc": [
+      {
+        "thu": 3,
+        "tiet_bd": 1,
+        "tiet_kt": 3,
+        "phong": "C103"
+      },
+      {
+        "thu": 6,
+        "tiet_bd": 1,
+        "tiet_kt": 3,
+        "phong": "A103"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT103_03",
+    "ma_mon": "IT103",
+    "ma_gv": "GV05",
+    "si_so_toi_da": 40,
+    "buoi_hoc": [
+      {
+        "thu": 2,
+        "tiet_bd": 4,
+        "tiet_kt": 6,
+        "phong": "B407"
+      },
+      {
+        "thu": 5,
+        "tiet_bd": 10,
+        "tiet_kt": 12,
+        "phong": "A404"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT201_01",
+    "ma_mon": "IT201",
+    "ma_gv": "GV02",
+    "si_so_toi_da": 30,
+    "buoi_hoc": [
+      {
+        "thu": 4,
+        "tiet_bd": 4,
+        "tiet_kt": 6,
+        "phong": "A105"
+      },
+      {
+        "thu": 3,
+        "tiet_bd": 10,
+        "tiet_kt": 12,
+        "phong": "B306"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT201_02",
+    "ma_mon": "IT201",
+    "ma_gv": "GV02",
+    "si_so_toi_da": 30,
+    "buoi_hoc": [
+      {
+        "thu": 6,
+        "tiet_bd": 1,
+        "tiet_kt": 3,
+        "phong": "C306"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT202_01",
+    "ma_mon": "IT202",
+    "ma_gv": "GV01",
+    "si_so_toi_da": 30,
+    "buoi_hoc": [
+      {
+        "thu": 5,
+        "tiet_bd": 1,
+        "tiet_kt": 3,
+        "phong": "A207"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT202_02",
+    "ma_mon": "IT202",
+    "ma_gv": "GV06",
+    "si_so_toi_da": 40,
+    "buoi_hoc": [
+      {
+        "thu": 6,
+        "tiet_bd": 7,
+        "tiet_kt": 9,
+        "phong": "B206"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT202_03",
+    "ma_mon": "IT202",
+    "ma_gv": "GV03",
+    "si_so_toi_da": 45,
+    "buoi_hoc": [
+      {
+        "thu": 6,
+        "tiet_bd": 7,
+        "tiet_kt": 9,
+        "phong": "A207"
+      },
+      {
+        "thu": 5,
+        "tiet_bd": 4,
+        "tiet_kt": 6,
+        "phong": "B106"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT203_01",
+    "ma_mon": "IT203",
+    "ma_gv": "GV01",
+    "si_so_toi_da": 35,
+    "buoi_hoc": [
+      {
+        "thu": 4,
+        "tiet_bd": 7,
+        "tiet_kt": 9,
+        "phong": "C303"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT203_02",
+    "ma_mon": "IT203",
+    "ma_gv": "GV06",
+    "si_so_toi_da": 30,
+    "buoi_hoc": [
+      {
+        "thu": 6,
+        "tiet_bd": 4,
+        "tiet_kt": 6,
+        "phong": "C301"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT203_03",
+    "ma_mon": "IT203",
+    "ma_gv": "GV04",
+    "si_so_toi_da": 45,
+    "buoi_hoc": [
+      {
+        "thu": 6,
+        "tiet_bd": 1,
+        "tiet_kt": 3,
+        "phong": "A207"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT204_01",
+    "ma_mon": "IT204",
+    "ma_gv": "GV05",
+    "si_so_toi_da": 40,
+    "buoi_hoc": [
+      {
+        "thu": 2,
+        "tiet_bd": 4,
+        "tiet_kt": 6,
+        "phong": "A305"
+      },
+      {
+        "thu": 6,
+        "tiet_bd": 7,
+        "tiet_kt": 9,
+        "phong": "B207"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT204_02",
+    "ma_mon": "IT204",
+    "ma_gv": "GV02",
+    "si_so_toi_da": 30,
+    "buoi_hoc": [
+      {
+        "thu": 5,
+        "tiet_bd": 4,
+        "tiet_kt": 6,
+        "phong": "C103"
+      },
+      {
+        "thu": 4,
+        "tiet_bd": 7,
+        "tiet_kt": 9,
+        "phong": "C203"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT204_03",
+    "ma_mon": "IT204",
+    "ma_gv": "GV01",
+    "si_so_toi_da": 30,
+    "buoi_hoc": [
+      {
+        "thu": 4,
+        "tiet_bd": 1,
+        "tiet_kt": 3,
+        "phong": "B304"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT301_01",
+    "ma_mon": "IT301",
+    "ma_gv": "GV05",
+    "si_so_toi_da": 35,
+    "buoi_hoc": [
+      {
+        "thu": 2,
+        "tiet_bd": 7,
+        "tiet_kt": 9,
+        "phong": "B102"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT301_02",
+    "ma_mon": "IT301",
+    "ma_gv": "GV04",
+    "si_so_toi_da": 40,
+    "buoi_hoc": [
+      {
+        "thu": 7,
+        "tiet_bd": 7,
+        "tiet_kt": 9,
+        "phong": "B402"
+      },
+      {
+        "thu": 2,
+        "tiet_bd": 4,
+        "tiet_kt": 6,
+        "phong": "B406"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT302_01",
+    "ma_mon": "IT302",
+    "ma_gv": "GV01",
+    "si_so_toi_da": 30,
+    "buoi_hoc": [
+      {
+        "thu": 4,
+        "tiet_bd": 4,
+        "tiet_kt": 6,
+        "phong": "A307"
+      },
+      {
+        "thu": 7,
+        "tiet_bd": 7,
+        "tiet_kt": 9,
+        "phong": "B407"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT302_02",
+    "ma_mon": "IT302",
+    "ma_gv": "GV03",
+    "si_so_toi_da": 35,
+    "buoi_hoc": [
+      {
+        "thu": 5,
+        "tiet_bd": 4,
+        "tiet_kt": 6,
+        "phong": "C306"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT303_01",
+    "ma_mon": "IT303",
+    "ma_gv": "GV05",
+    "si_so_toi_da": 45,
+    "buoi_hoc": [
+      {
+        "thu": 3,
+        "tiet_bd": 10,
+        "tiet_kt": 12,
+        "phong": "C207"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT303_02",
+    "ma_mon": "IT303",
+    "ma_gv": "GV03",
+    "si_so_toi_da": 40,
+    "buoi_hoc": [
+      {
+        "thu": 4,
+        "tiet_bd": 7,
+        "tiet_kt": 9,
+        "phong": "B303"
+      }
+    ]
+  },
+  {
+    "ma_lop": "IT303_03",
+    "ma_mon": "IT303",
+    "ma_gv": "GV05",
+    "si_so_toi_da": 40,
+    "buoi_hoc": [
+      {
+        "thu": 4,
+        "tiet_bd": 4,
+        "tiet_kt": 6,
+        "phong": "C105"
+      }
+    ]
+  }
+]
